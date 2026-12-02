@@ -210,6 +210,107 @@ Release Managers and SREs coordinate the operational readiness and safe deployme
 
 ---
 
+## Executive Sponsors / Steering Committees
+
+### Role Summary
+Executive Sponsors or Steering Committees provide strategic sponsorship and resolve decisions that exceed the project team's authority. Their responsibilities may be held by one sponsor or shared by a committee.
+
+### Responsibilities
+- Champion the project and its alignment with organizational strategy
+- Make funding and strategic priority decisions within their authority
+- Resolve escalated cross-organizational issues and trade-offs
+- Review project health, risks, and progress toward intended outcomes
+
+### Goals
+- Maintain strategic support and clear decision-making
+- Remove organizational obstacles to successful delivery
+
+### Typical Communication
+- Steering meetings and project health reviews
+- Escalation decisions and stakeholder briefings
+
+### Interactions with Other Roles
+- Partners with the Product Manager on strategic outcomes and trade-offs; the Product Manager remains accountable for product direction and backlog priority.
+- Works with the Project Manager on project health, escalations, and decisions while leaving day-to-day delivery coordination with the Project Manager.
+
+---
+
+## Project Coordinators / Project Administrators
+
+### Role Summary
+Project Coordinators or Project Administrators support the organization and documentation of delivery work, helping the team keep information and follow-ups current.
+
+### Responsibilities
+- Arrange meetings, prepare materials, and record actions and decisions
+- Track follow-ups and help maintain project schedules and documentation
+- Keep project boards and shared information current
+- Bring overdue actions, changes, and emerging concerns to the Project Manager's attention
+
+### Goals
+- Make project information easy to find and act on
+- Reduce missed follow-ups and administrative delays
+
+### Typical Communication
+- Meeting notes, action trackers, and decision logs
+- Schedule updates and project board updates
+
+### Interactions with Other Roles
+- Supports the Project Manager, who remains accountable for the project plan, risks, and stakeholder reporting.
+- Coordinates updates and follow-ups with Product Managers, Developers, and other contributors so project information reflects their work.
+
+---
+
+## Customer / Business Stakeholder Representatives
+
+### Role Summary
+Customer or Business Stakeholder Representatives bring customer and business perspectives to project discussions and help validate that outcomes address the agreed needs.
+
+### Responsibilities
+- Communicate business or customer needs, constraints, and expected outcomes
+- Provide timely feedback on requirements, workflows, and proposed solutions
+- Participate in validating delivered workflows and outcomes
+- Raise changes or concerns that could affect scope or delivery
+
+### Goals
+- Ensure stakeholder needs are understood and considered
+- Identify gaps between delivered outcomes and business or customer expectations
+
+### Typical Communication
+- Requirements workshops and stakeholder interviews
+- Reviews, demonstrations, and validation feedback
+
+### Interactions with Other Roles
+- Works with the Product Manager and Business Analyst to clarify needs and acceptance criteria; the Product Manager retains product direction and backlog prioritization.
+- Shares feedback affecting scope or timing with the Project Manager for coordination, and collaborates with UX Designers / User Researchers on user workflows and validation.
+
+---
+
+## Change Management / Communications Leads
+
+### Role Summary
+Change Management or Communications Leads plan stakeholder communications and adoption support so affected people understand and can use project outcomes.
+
+### Responsibilities
+- Identify affected stakeholder groups and assess change and adoption needs
+- Plan communications, training, and other adoption support
+- Coordinate readiness activities and collect feedback on adoption
+- Surface adoption risks and recommended follow-up work
+
+### Goals
+- Help stakeholders understand and adopt changes
+- Reduce disruption and make adoption concerns visible early
+
+### Typical Communication
+- Stakeholder communication and training plans
+- Readiness updates, feedback summaries, and adoption reports
+
+### Interactions with Other Roles
+- Coordinates milestones, stakeholder impacts, and adoption risks with the Project Manager, who retains overall delivery coordination.
+- Aligns adoption activities with the Product Manager's intended outcomes and priorities, and works with UX Designers / User Researchers to incorporate user needs and feedback.
+- Coordinates with Customer / Business Stakeholder Representatives on affected workflows and readiness; the Product Manager retains product decisions.
+
+---
+
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.

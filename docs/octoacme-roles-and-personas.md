@@ -1,6 +1,7 @@
 # OctoAcme Personas
 
 This document defines typical roles and responsibilities used in OctoAcme project docs and exercises.
+Roles are adaptable: one person may cover multiple roles on a small team, or a role may be shared. Make ownership explicit for each project so responsibilities are covered without duplicating decision-making.
 
 ---
 
@@ -72,6 +73,140 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Weekly status updates and stakeholder reports
 - Risk registers and decision logs
 - Coordination via project boards and meeting facilitation
+
+---
+
+## Scrum Masters / Agile Facilitators
+
+### Role Summary
+Scrum Masters or Agile Facilitators help teams use their chosen delivery practices effectively. They facilitate team collaboration and help remove impediments; they do not replace the Project Manager's ownership of plans, schedules, or stakeholder reporting.
+
+### Responsibilities
+- Facilitate standups, planning, reviews, and retrospectives as appropriate
+- Help the team identify and address impediments, escalating cross-team blockers when needed
+- Coach the team on its agreed ways of working and encourage continuous improvement
+- Help make work and team-level delivery concerns visible
+
+### Goals
+- Enable productive collaboration and continuous improvement
+- Surface blockers early and help the team resolve them
+
+### Typical Communication
+- Team ceremonies and working agreements
+- Impediment tracking and retrospective actions
+- Coordination with the Project Manager on delivery risks and dependencies
+
+### Interactions with Other Roles
+- Works with the Project Manager to make blockers, dependencies, and team-level risks visible while leaving project-plan and stakeholder-reporting ownership with the Project Manager.
+- Helps Developers improve collaboration and flow; partners with the Product Manager to keep planning and review discussions aligned with product priorities.
+
+---
+
+## Business Analysts
+
+### Role Summary
+Business Analysts clarify stakeholder and business needs, translating them into requirements, workflows, and acceptance criteria that teams can understand and validate.
+
+### Responsibilities
+- Elicit and document business needs, requirements, and process workflows
+- Identify gaps, assumptions, and dependencies in requirements
+- Help define clear, testable acceptance criteria
+- Support validation that delivered work meets the agreed need
+
+### Goals
+- Build shared understanding of the problem and expected outcomes
+- Reduce ambiguity and rework caused by incomplete requirements
+
+### Typical Communication
+- Stakeholder interviews and requirements workshops
+- Process maps, feature specifications, and acceptance criteria
+- Ongoing clarification with delivery and test teams
+
+### Interactions with Other Roles
+- Partners with the Product Manager to clarify customer needs, scope, and priorities; the Product Manager remains accountable for product direction and backlog priority.
+- Works with Developers to answer requirement questions and assess trade-offs, and with QA / Test Engineers to make expected behavior testable.
+- Shares requirement changes and dependencies with the Project Manager for planning and coordination.
+
+---
+
+## QA / Test Engineers
+
+### Role Summary
+QA / Test Engineers help the team build confidence in quality by planning and performing testing throughout delivery, and by making defects and quality risks visible.
+
+### Responsibilities
+- Define test approaches aligned with acceptance criteria and project risks
+- Create and maintain automated and exploratory tests
+- Report defects with clear reproduction details and impact
+- Assess test coverage and communicate unresolved quality risks
+
+### Goals
+- Detect issues early and provide evidence about product quality
+- Support reliable releases without treating testing as a handoff at the end
+
+### Typical Communication
+- Test plans, test results, and defect reports
+- Collaboration during development and code review
+- Release-readiness updates and quality-risk discussions
+
+### Interactions with Other Roles
+- Works with Developers throughout implementation to prevent, investigate, and resolve defects.
+- Confirms acceptance criteria and expected behavior with the Product Manager or Business Analyst.
+- Shares quality risks and release-readiness evidence with the Project Manager and Release Manager / SRE; advises on risk but does not independently decide product scope or release timing.
+
+---
+
+## UX Designers / User Researchers
+
+### Role Summary
+UX Designers and User Researchers investigate user needs and shape usable, accessible experiences through research, design, and validation.
+
+### Responsibilities
+- Plan and conduct user research or usability evaluations
+- Create and communicate user flows, interaction designs, and prototypes
+- Identify usability and accessibility concerns and recommend improvements
+- Validate design assumptions with users and share findings with the team
+
+### Goals
+- Ensure solutions address user needs and are understandable and usable
+- Reduce the risk of investing in experiences that do not solve the right problem
+
+### Typical Communication
+- Research findings and usability reports
+- Design reviews, prototypes, and user-flow documentation
+- Ongoing collaboration during product planning and implementation
+
+### Interactions with Other Roles
+- Partners with the Product Manager to connect user needs and research findings to product outcomes and priorities.
+- Works with the Business Analyst to align user workflows with documented needs, and with Developers to ensure designs are understood and feasible.
+- Shares usability findings and design changes with the Project Manager when they affect scope, dependencies, or delivery plans.
+
+---
+
+## Release Managers / Site Reliability Engineers (SREs)
+
+### Role Summary
+Release Managers and SREs coordinate the operational readiness and safe deployment of changes. Depending on the team, these responsibilities may be held by one role or shared across people.
+
+### Responsibilities
+- Coordinate release readiness checks, deployment plans, and rollback plans
+- Confirm monitoring, alerting, and operational support needs are addressed
+- Monitor releases and help coordinate incident response when needed
+- Feed operational reliability issues and lessons back into planned work
+
+### Goals
+- Make releases predictable, observable, and recoverable
+- Protect service reliability while enabling timely delivery
+
+### Typical Communication
+- Release checklists, deployment plans, and readiness updates
+- Operational dashboards, alerts, and incident reviews
+- Coordination with delivery teams before and after deployment
+
+### Interactions with Other Roles
+- Coordinates with Developers and QA / Test Engineers on deployment requirements, test evidence, and rollback readiness.
+- Works with the Project Manager on release timing, dependencies, and operational risks; the Project Manager retains overall project coordination.
+- Shares operational findings with the Product Manager so reliability and follow-up work can be prioritized against product outcomes.
 
 ---
 

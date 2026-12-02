@@ -1,6 +1,6 @@
 # OctoAcme Personas
 
-This document defines typical roles and responsibilities used in OctoAcme project docs and exercises.
+This document defines *typical roles and responsibilities* used in OctoAcme project docs and exercises.
 Roles are adaptable: one person may cover multiple roles on a small team, or a role may be shared. Make ownership explicit for each project so responsibilities are covered without duplicating decision-making.
 
 ---
